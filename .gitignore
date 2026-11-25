@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Environment variables
+.env
+
+# Uploaded files
+backend/uploads/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/

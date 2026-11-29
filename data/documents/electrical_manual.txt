@@ -1,0 +1,5 @@
+Electrical Maintenance Manual
+
+Inspect electrical cables for physical damage.
+Check power supply voltage regularly.
+Replace damaged circuit breakers when necessary.

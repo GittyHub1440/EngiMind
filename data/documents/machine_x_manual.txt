@@ -1,0 +1,11 @@
+Machine X Maintenance Manual
+
+Machine X normally operates between 40 and 70 degrees Celsius.
+
+If the temperature exceeds 80 degrees Celsius, inspect the cooling system.
+
+Check the ventilation openings for dust accumulation.
+
+Inspect the cooling fan for mechanical damage.
+
+The cooling system should be inspected every 30 days.

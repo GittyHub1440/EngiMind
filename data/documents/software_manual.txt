@@ -1,0 +1,5 @@
+Software Maintenance Manual
+
+The machine operating system requires monthly updates.
+Software patches improve application stability.
+Always back up configuration files before updating.

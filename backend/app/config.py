@@ -1,10 +1,17 @@
 import os
 from sqlalchemy import URL
 from dotenv import load_dotenv
+from pathlib import Path
 
 load_dotenv()
 
 class Config:
+
+    BASE_DIR = Path(__file__).resolve().parents[2]
+
+    UPLOAD_FOLDER = str(BASE_DIR / "uploads")
+
+    MAX_CONTENT_LENGTH = 20 * 1024 * 1024
 
     SECRET_KEY = os.getenv("SECRET_KEY", "development-only-key")
 

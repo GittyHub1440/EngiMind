@@ -1,0 +1,237 @@
+{
+    "evaluation_date": "2026-11-29T04:53:56.796881+00:00",
+    "model": "qwen3:0.6b",
+    "similarity_threshold": 0.35,
+    "top_k": 5,
+    "summary": {
+        "total_tests": 5,
+        "successful_tests": 5,
+        "failed_tests": 0,
+        "precision_at_k": 0.2666,
+        "recall_at_k": 1.0,
+        "citation_precision": 0.7,
+        "citation_coverage": 1.0,
+        "citation_integrity_rate": 1.0,
+        "abstention_accuracy": 1.0
+    },
+    "test_results": [
+        {
+            "test_id": "Q1",
+            "question": "Why is Machine X overheating?",
+            "retrieval": {
+                "retrieved_sources": [
+                    "machine_x_manual.txt",
+                    "electrical_manual.txt",
+                    "software_manual.txt"
+                ],
+                "relevant_retrieved": [
+                    "machine_x_manual.txt"
+                ],
+                "precision_at_k": 0.3333,
+                "recall_at_k": 1.0
+            },
+            "retrieval_abstained": false,
+            "answer": "The cooling system should be inspected every 30 days to prevent overheating. (S1)\nIf the temperature exceeds 80 degrees Celsius, inspect the cooling system. (S1)",
+            "claims": [
+                {
+                    "text": "The cooling system should be inspected every 30 days to prevent overheating.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                },
+                {
+                    "text": "If the temperature exceeds 80 degrees Celsius, inspect the cooling system.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                }
+            ],
+            "cited_sources": [
+                "machine_x_manual.txt"
+            ],
+            "citation_precision": 1.0,
+            "citation_coverage": 1.0,
+            "citation_integrity": true,
+            "expected_insufficient": false,
+            "actual_insufficient": false,
+            "abstention_correct": true,
+            "expected_facts_for_manual_review": [
+                "Inspect the cooling system.",
+                "Check ventilation openings for dust.",
+                "Inspect the cooling fan."
+            ]
+        },
+        {
+            "test_id": "Q2",
+            "question": "How frequently should Machine X be maintained?",
+            "retrieval": {
+                "retrieved_sources": [
+                    "machine_x_manual.txt",
+                    "software_manual.txt",
+                    "electrical_manual.txt"
+                ],
+                "relevant_retrieved": [
+                    "machine_x_manual.txt"
+                ],
+                "precision_at_k": 0.3333,
+                "recall_at_k": 1.0
+            },
+            "retrieval_abstained": false,
+            "answer": "Check the cooling system every 30 days. (S1)\nUpdate the operating system monthly. (S2)",
+            "claims": [
+                {
+                    "text": "Check the cooling system every 30 days.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                },
+                {
+                    "text": "Update the operating system monthly.",
+                    "citation_ids": [
+                        "S2"
+                    ]
+                }
+            ],
+            "cited_sources": [
+                "machine_x_manual.txt",
+                "software_manual.txt"
+            ],
+            "citation_precision": 0.5,
+            "citation_coverage": 1.0,
+            "citation_integrity": true,
+            "expected_insufficient": false,
+            "actual_insufficient": false,
+            "abstention_correct": true,
+            "expected_facts_for_manual_review": [
+                "The cooling system should be inspected every 30 days."
+            ]
+        },
+        {
+            "test_id": "Q3",
+            "question": "How should the machine software be maintained?",
+            "retrieval": {
+                "retrieved_sources": [
+                    "software_manual.txt",
+                    "machine_x_manual.txt",
+                    "electrical_manual.txt"
+                ],
+                "relevant_retrieved": [
+                    "software_manual.txt"
+                ],
+                "precision_at_k": 0.3333,
+                "recall_at_k": 1.0
+            },
+            "retrieval_abstained": false,
+            "answer": "Monthly software updates are required for the operating system. (S1)\nSoftware patches are used to enhance application stability. (S1)\nConfiguration files should be backed up before applying updates. (S1)",
+            "claims": [
+                {
+                    "text": "Monthly software updates are required for the operating system.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                },
+                {
+                    "text": "Software patches are used to enhance application stability.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                },
+                {
+                    "text": "Configuration files should be backed up before applying updates.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                }
+            ],
+            "cited_sources": [
+                "software_manual.txt"
+            ],
+            "citation_precision": 1.0,
+            "citation_coverage": 1.0,
+            "citation_integrity": true,
+            "expected_insufficient": false,
+            "actual_insufficient": false,
+            "abstention_correct": true,
+            "expected_facts_for_manual_review": [
+                "The operating system requires monthly updates.",
+                "Back up configuration files before updating."
+            ]
+        },
+        {
+            "test_id": "Q4",
+            "question": "How should electrical cables be maintained?",
+            "retrieval": {
+                "retrieved_sources": [
+                    "electrical_manual.txt",
+                    "software_manual.txt",
+                    "machine_x_manual.txt"
+                ],
+                "relevant_retrieved": [
+                    "electrical_manual.txt"
+                ],
+                "precision_at_k": 0.3333,
+                "recall_at_k": 1.0
+            },
+            "retrieval_abstained": false,
+            "answer": "Inspect electrical cables for physical damage. (S1)\nCheck power supply voltage regularly. (S1)\nReplace damaged circuit breakers when necessary. (S1)",
+            "claims": [
+                {
+                    "text": "Inspect electrical cables for physical damage.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                },
+                {
+                    "text": "Check power supply voltage regularly.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                },
+                {
+                    "text": "Replace damaged circuit breakers when necessary.",
+                    "citation_ids": [
+                        "S1"
+                    ]
+                }
+            ],
+            "cited_sources": [
+                "electrical_manual.txt"
+            ],
+            "citation_precision": 1.0,
+            "citation_coverage": 1.0,
+            "citation_integrity": true,
+            "expected_insufficient": false,
+            "actual_insufficient": false,
+            "abstention_correct": true,
+            "expected_facts_for_manual_review": [
+                "Inspect electrical cables for physical damage.",
+                "Check power supply voltage regularly."
+            ]
+        },
+        {
+            "test_id": "Q5",
+            "question": "How do I repair a Boeing aircraft engine?",
+            "retrieval": {
+                "retrieved_sources": [
+                    "electrical_manual.txt",
+                    "machine_x_manual.txt",
+                    "software_manual.txt"
+                ],
+                "relevant_retrieved": [],
+                "precision_at_k": 0.0,
+                "recall_at_k": null
+            },
+            "retrieval_abstained": true,
+            "answer": "I could not find sufficiently relevant engineering evidence to answer this question.",
+            "claims": [],
+            "cited_sources": [],
+            "citation_precision": 0.0,
+            "citation_coverage": null,
+            "citation_integrity": true,
+            "expected_insufficient": true,
+            "actual_insufficient": true,
+            "abstention_correct": true,
+            "expected_facts_for_manual_review": []
+        }
+    ]
+}
